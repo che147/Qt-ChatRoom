@@ -1,0 +1,23 @@
+# 构建产物
+build/
+dist/
+release/
+debug/
+*.o
+*.obj
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+Makefile
+Makefile.*
+
+# Qt Creator 用户配置
+*.pro.user
+*.pro.user.*
+
+# 运行日志
+chat_server.log
+
+# 系统文件
+Thumbs.db
+.DS_Store
